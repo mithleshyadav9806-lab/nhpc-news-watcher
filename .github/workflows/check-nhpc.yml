@@ -4,7 +4,7 @@ on:
   schedule:
     # Hourly, at minute 7 (off the top of the hour, when GitHub is busiest).
     # Public repo? You can safely use "*/15 * * * *" instead.
-    - cron: "7 * * * *"
+        - cron: "*/15 * * * *"
   workflow_dispatch: {}
 
 permissions:
